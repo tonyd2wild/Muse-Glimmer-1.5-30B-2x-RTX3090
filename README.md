@@ -2,9 +2,10 @@
 
 **Status: working day-0 recipe (2026-12-18).** Meta's Muse Glimmer 1.5 30B (INT4 QAT weights as Q4_K GGUF) on two
 RTX 3090 24 GB cards with `llama-server`: **8 concurrent slots sharing a 1,048,576-token KV pool** (up to 262,144
-tokens per request), vision (image + video), OpenAI-style tool calling, reasoning effort control, and the DFlash-2
-drafter for speculative decoding. Single stream: about **260 tok/s on tool calls, 215-231 on code, 189 on a long reasoning trace** and 88 on plain
-prose; **3 streams: 320 tok/s aggregate on code**. Prompt processing 1,650 tok/s on a 16K prompt.
+tokens per request), image input (video is built in but untested here), OpenAI-style tool calling, reasoning
+effort control, and the DFlash-2 drafter for speculative decoding. Single stream: about **260 tok/s on tool calls,
+215-231 on code, 189 on a long reasoning trace** and 88 on plain prose; **3 streams: 320 tok/s aggregate on code**.
+Prompt processing 1,650 tok/s on a 16K prompt.
 
 Unofficial community recipe. Not affiliated with Meta. This repo has no weights and no llama.cpp source: it pins the
 exact upstream commits and gives the build, run, bench and prompting notes we used.
