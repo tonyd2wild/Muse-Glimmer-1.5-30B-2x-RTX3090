@@ -1,5 +1,7 @@
 # Muse Glimmer 1.5 30B on 2x RTX 3090: llama.cpp recipe with a 1M-token KV pool, vision, tools and DFlash-2
 
+**vLLM version:** [Muse-Glimmer-1.5-30B-vLLM-2x-RTX3090](https://github.com/tonyd2wild/Muse-Glimmer-1.5-30B-vLLM-2x-RTX3090) (same model and box, Meta's INT4 weights served exactly through a custom vLLM plugin).
+
 **Status: working day-0 recipe (2026-12-18).** Meta's Muse Glimmer 1.5 30B (INT4 QAT weights as Q4_K GGUF) on two
 RTX 3090 24 GB cards with `llama-server`: **8 concurrent slots sharing a 1,048,576-token KV pool** (up to 262,144
 tokens per request), image input (video is built in but untested here), OpenAI-style tool calling, reasoning
